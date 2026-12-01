@@ -1,21 +1,16 @@
-<h2 align="center">Olá, eu sou o Gustavo 👋</h2>
-<p align="center">Desenvolvedor Back-end Java · Spring Boot · PostgreSQL · APIs REST<br>ADS na Fatec Zona Leste · São Paulo</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0d1117,100:2f81f7&text=Gustavo%20de%20Souza&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Desenvolvedor%20Back-end%20Java&descAlignY=60&descSize=18" />
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="36" alt="Java" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="36" alt="Spring Boot" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="36" alt="PostgreSQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="36" alt="TypeScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="36" alt="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="36" alt="MongoDB" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="36" alt="Git" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="36" alt="Linux" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=520&lines=Spring+Boot+%C2%B7+PostgreSQL+%C2%B7+APIs+REST;ADS+na+Fatec+Zona+Leste+%C2%B7+S%C3%A3o+Paulo;TCC+com+vis%C3%A3o+computacional+apresentado+na+IBM" alt="Typing SVG" />
 </p>
 
-### 🚀 Destaque
-- [**Agro-G.E.S.F**](https://github.com/GustavoS07/Agro-G.E.S.F): IA que detecta pragas em plantações por imagem (TCC apresentado na IBM)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,ts,vite,python,mongodb,git,linux&theme=dark" alt="Stack" />
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gustavosouza27"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:gustavomorais0627@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
 </p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:2f81f7,100:0d1117&section=footer" />
